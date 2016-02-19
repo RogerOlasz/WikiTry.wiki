@@ -1,8 +1,8 @@
 # Title1
 
-# Title2
+## Title2
 
-# Title3
+### Title3
 
 Here the first text of this pro wiki.
 
