@@ -1,0 +1,1 @@
+El Carlos és un mal leader. Cabronzete. Brainwashing Studios !!!
